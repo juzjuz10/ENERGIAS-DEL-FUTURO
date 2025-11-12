@@ -1,0 +1,245 @@
+/* configuraciones generales */
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  background-color: #f5f9ff;
+  color: #333;
+}
+
+h1, h2 {
+  color: #0468b1;
+  text-align: center;
+  margin-top: 20px;
+}
+
+p {
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* header */
+.header {
+  background-color: #0468b1;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.4s ease;
+}
+
+
+.header:hover {
+  background-color: #035a9d;
+}
+
+.logo_encabezado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo_encabezado img {
+  width: 50px;
+  height: 50px;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover,
+.nav a.activo {
+  color: #cde4ff;
+}
+
+/* contenido */
+.contenedor_texto {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 90%;
+  margin: 60px auto;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+}
+
+
+#imagen_energia {
+  border-radius: 10px;
+  width: 60%;
+  display: block;
+  margin: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.6s ease; 
+}
+
+/* animacion */
+#imagen_energia:hover {
+  transform: scale(1.05) rotate(1deg);
+  
+}
+
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  width: 90%;
+  margin: 40px auto;
+}
+
+.caja {
+  background-color: #fff;
+  border: 2px solid #0468b1;
+  border-radius: 12px;
+  width: 300px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(4, 104, 177, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caja:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(4, 104, 177, 0.3);
+}
+
+.caja h3 {
+  text-align: center;
+  color: #0468b1;
+}
+
+.caja img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.explora {
+  text-align: center;
+  width: 70%;
+  margin: 50px auto;
+  background-color: #eaf4ff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(4, 104, 177, 0.15);
+}
+
+/* Botón */
+.boton {
+  display: inline-block;
+  position: relative;
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background-color: #0468b1;
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: background-color 0.3s ease;
+}
+
+
+.boton::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: all 0.6s ease;
+}
+
+.boton:hover::after {
+  left: 100%;
+}
+
+.boton:hover {
+  background-color: #035a9d;
+}
+
+
+.icono_flotante {
+  position: absolute;
+  right: 25px;
+  bottom: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: #0468b1;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.icono_flotante img {
+  width: 35px;
+  height: 35px;
+}
+
+.icono_flotante:hover {
+  transform: scale(1.1);
+  background-color: #024a83;
+}
+
+/* footer*/
+footer {
+  background-color: #0468b1;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* media query*/
+@media (max-width: 768px) {
+  #imagen_energia {
+    width: 90%;
+    margin-top: 10px;
+  }
+
+  .contenedor_texto p {
+    width: 90%;
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 16px;
+  }
+
+  .contenedor {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
